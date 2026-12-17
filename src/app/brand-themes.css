@@ -209,6 +209,15 @@ img {
   background: #ffffff;
 }
 
+.school-portal-page > *,
+.school-portal-page .portal-content,
+.school-portal-page .school-about,
+.school-portal-page .fee-breakdown-section,
+.school-portal-page .portal-columns {
+  min-width: 0;
+  width: 100%;
+}
+
 .school-portal-page .portal-hero {
   background: linear-gradient(135deg, var(--sky), #ffffff 82%);
 }
