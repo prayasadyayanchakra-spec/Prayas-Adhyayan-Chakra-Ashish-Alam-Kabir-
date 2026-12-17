@@ -1,0 +1,322 @@
+:root {
+  --ink: #171717;
+  --blue: #e53935;
+  --sky: #fff1f2;
+  --cream: #ffffff;
+  --muted: #5f6368;
+  --line: #e5e7eb;
+  --lime: #ffe4e6;
+}
+
+body {
+  background: #ffffff;
+  color: #171717;
+}
+
+img {
+  object-fit: contain !important;
+  object-position: center;
+  transform: none !important;
+}
+
+.button-dark,
+.payment-open {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+.button-dark:hover,
+.payment-open:hover {
+  background: var(--accent-deep, #c62828);
+}
+
+.button-light,
+.outline-button {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.admin-tab.active {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.admin-table button {
+  background: var(--sky);
+  border-color: var(--line);
+  color: var(--blue);
+}
+
+.pac-home {
+  --pac-ink: #171717;
+  --pac-paper: #ffffff;
+  --pac-muted: #5f6368;
+  --pac-line: #e5e7eb;
+  --pac-orange: #e53935;
+  --pac-green: #c62828;
+  background: #ffffff;
+  color: #171717;
+}
+
+.pac-home .pac-header,
+.pac-home .pac-wings,
+.pac-home .pac-about,
+.pac-home .pac-news {
+  background: #ffffff;
+}
+
+.pac-home .pac-intro-strip,
+.pac-home .pac-schools,
+.pac-home .pac-flagship {
+  background: #fff1f2;
+}
+
+.pac-home .pac-school-card,
+.pac-home .pac-news-card,
+.pac-home .pac-wing-card,
+.pac-home .pac-commerce-card {
+  background: #ffffff;
+  border-color: #e5e7eb;
+  box-shadow: 0 8px 24px rgba(23, 23, 23, 0.06);
+}
+
+.pac-home .pac-commerce {
+  background: linear-gradient(135deg, #fff1f2, #ffffff 72%);
+  color: #171717;
+}
+
+.pac-home .pac-commerce .pac-kicker,
+.pac-home .pac-commerce-top > p,
+.pac-home .pac-commerce-copy p {
+  color: #5f6368;
+}
+
+.pac-home .pac-commerce h2 em,
+.pac-home .pac-section-heading h2 em,
+.pac-home .pac-about h2 em,
+.pac-home .pac-mission-grid h3 em,
+.pac-home .pac-hero h1 em {
+  color: #e53935;
+}
+
+.pac-home .pac-commerce-copy > span,
+.pac-home .pac-news-link,
+.pac-home .pac-read-more summary,
+.pac-home .pac-news-categories button.active {
+  color: #c62828 !important;
+}
+
+.pac-home .pac-news-categories button.active {
+  border-bottom-color: #e53935;
+}
+
+.pac-home .pac-button-dark {
+  background: #e53935;
+}
+
+.pac-home .pac-button-dark:hover,
+.pac-home .pac-round-link:hover {
+  background: #c62828;
+}
+
+.pac-home .pac-school-image,
+.pac-home .pac-wing-image,
+.pac-home .pac-commerce-image,
+.pac-home .pac-news-media,
+.pac-home .pac-flagship-image,
+.pac-home .pac-person-photo,
+.pac-home .pac-hero-photo {
+  background: #fff1f2;
+}
+
+.pac-home .pac-hero-photo {
+  border-radius: 24px;
+  transform: none;
+}
+
+.pac-home .pac-hero-photo::after {
+  display: none;
+}
+
+.pac-home .pac-person-photo {
+  border-radius: 16px;
+}
+
+.pac-home .pac-hero-logo {
+  background: #fff1f2;
+}
+
+.pac-home .pac-footer {
+  background: #171717;
+}
+
+.pac-home .pac-button-outline:hover {
+  background: #e53935;
+}
+
+.pac-home .pac-button-outline span,
+.pac-home .pac-text-link span,
+.pac-home .pac-timeline article > span {
+  color: #e53935;
+}
+
+.pac-home .pac-intro-inner p:first-child strong {
+  color: #c62828;
+}
+
+.pac-home .pac-mobile-nav nav {
+  background: #ffffff;
+}
+
+.school-portal-page {
+  --ink: #171717;
+  --blue: #e53935;
+  --accent-deep: #c62828;
+  --sky: #fff1f2;
+  --cream: #ffffff;
+  --muted: #5f6368;
+  --line: #e5e7eb;
+  --lime: #ffe4e6;
+  background: #ffffff;
+  color: #171717;
+}
+
+.school-portal-page[data-school-theme="bokakhat-jatiya-bidyalay"],
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] {
+  --blue: #ff7900;
+  --accent-deep: #e56700;
+  --sky: #fff0e0;
+  --lime: #fff0e0;
+}
+
+.school-portal-page[data-school-theme="brahmaputra-jatiya-bidyalay"],
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] {
+  --blue: #16a34a;
+  --accent-deep: #15803d;
+  --sky: #dcfce7;
+  --lime: #dcfce7;
+}
+
+.school-portal-page[data-school-theme="mohuramukh-jatiya-bidyalay"],
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] {
+  --blue: #2563eb;
+  --accent-deep: #1d4ed8;
+  --sky: #dbeafe;
+  --lime: #dbeafe;
+}
+
+.school-portal-page .portal-header {
+  background: #ffffff;
+}
+
+.school-portal-page .portal-hero {
+  background: linear-gradient(135deg, var(--sky), #ffffff 82%);
+}
+
+.school-portal-page .portal-hero h1 em,
+.school-portal-page .portal-content h2 em,
+.school-portal-page .fee-breakdown-section h2 em,
+.school-portal-page .school-about h2 em {
+  color: var(--blue);
+}
+
+.school-portal-page .portal-hero .hero-school-logo {
+  opacity: 0.1;
+}
+
+.school-portal-page .portal-notices b,
+.school-portal-page .portal-notices article a,
+.school-portal-page .breakdown-table .total-row td:last-child {
+  color: var(--blue);
+}
+
+.school-portal-page .portal-notices::before,
+.school-portal-page .breakdown-table th {
+  background: var(--sky);
+}
+
+.school-portal-page .breakdown-table .total-row {
+  background: var(--sky);
+}
+
+.school-portal-page .portal-admission {
+  background: var(--sky);
+}
+
+.school-portal-page .breakdown-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.school-portal-page .breakdown-table th,
+.school-portal-page .breakdown-table td {
+  overflow-wrap: anywhere;
+}
+
+.school-portal-page .portal-fee {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.school-portal-page .portal-fee > div {
+  min-width: 720px;
+}
+
+.school-portal-page .payment-methods button.active {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.school-portal-page .portal-footer {
+  background: #171717;
+  color: #ffffff;
+}
+
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] .admin-header h1 em,
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] .admin-header h1 em,
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] .admin-header h1 em,
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] .admin-panel h2 em,
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] .admin-panel h2 em,
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] .admin-panel h2 em {
+  color: var(--blue);
+}
+
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] .admin-table th,
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] .admin-table th,
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] .admin-table th {
+  background: var(--sky);
+}
+
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] .chart-row div,
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] .chart-row div,
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] .chart-row div {
+  background: var(--sky);
+}
+
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] .chart-row i,
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] .chart-row i,
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] .chart-row i {
+  background: var(--blue);
+}
+
+.admin-page[data-school-theme="bokakhat-jatiya-bidyalay"] .admin-table button,
+.admin-page[data-school-theme="brahmaputra-jatiya-bidyalay"] .admin-table button,
+.admin-page[data-school-theme="mohuramukh-jatiya-bidyalay"] .admin-table button {
+  background: var(--sky);
+  border-color: var(--line);
+  color: var(--blue);
+}
+
+.marketplace-card-image,
+.dashboard-photo,
+.news-photo,
+.initiative-image,
+.school-image {
+  background: #fff1f2;
+}
+
+@media (max-width: 760px) {
+  .pac-home .pac-hero-photo {
+    border-radius: 20px;
+  }
+}

@@ -1,0 +1,580 @@
+@media (max-width: 600px) {
+  .pac-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .pac-header-inner {
+    height: 58px;
+    padding: 0 15px;
+  }
+
+  .pac-brand img {
+    height: 34px;
+    width: 34px;
+  }
+
+  .pac-hero {
+    gap: 14px;
+    padding: 27px 17px 22px;
+  }
+
+  .pac-hero h1 {
+    font-size: clamp(38px, 10vw, 48px);
+    max-width: 460px;
+  }
+
+  .pac-hero .pac-kicker {
+    font-size: 8px;
+    margin-bottom: 10px;
+  }
+
+  .pac-hero-lede {
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 12px 0;
+  }
+
+  .pac-hero-actions {
+    gap: 14px;
+  }
+
+  .pac-hero-actions .pac-button {
+    font-size: 9px;
+    padding: 10px 13px;
+  }
+
+  .pac-text-link {
+    font-size: 9px;
+  }
+
+  .pac-hero-values {
+    font-size: 7px;
+    gap: 9px;
+    margin-top: 17px;
+  }
+
+  .pac-hero-art {
+    min-height: 145px;
+  }
+
+  .pac-hero-photo {
+    height: 138px;
+    right: 7%;
+    width: 73%;
+  }
+
+  .pac-hero-logo {
+    border-width: 4px;
+    bottom: 0;
+    height: 76px;
+    width: 76px;
+  }
+
+  .pac-hero-logo img {
+    height: 39px;
+    width: 39px;
+  }
+
+  .pac-hero-logo span {
+    font-size: 6px;
+    margin-top: 2px;
+  }
+
+  .pac-hero-index {
+    bottom: 2px;
+    font-size: 7px;
+  }
+
+  .pac-intro-inner {
+    align-items: center;
+    column-gap: 9px;
+    grid-template-columns: 1fr auto;
+    padding-bottom: 14px;
+    padding-top: 14px;
+    row-gap: 6px;
+  }
+
+  .pac-intro-inner p:first-child {
+    font-size: 12px;
+    grid-column: 1 / -1;
+  }
+
+  .pac-intro-inner p:nth-child(2) {
+    font-size: 9px;
+    line-height: 1.45;
+  }
+
+  .pac-intro-inner > a {
+    font-size: 8px;
+  }
+
+  .pac-home .pac-news,
+  .pac-section,
+  .pac-commerce,
+  .pac-about {
+    padding-bottom: 34px;
+    padding-top: 34px;
+  }
+
+  .pac-section-heading {
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .pac-section-heading .pac-kicker,
+  .pac-commerce .pac-kicker,
+  .pac-about .pac-kicker {
+    font-size: 8px;
+    margin-bottom: 9px;
+  }
+
+  .pac-section-heading h2,
+  .pac-commerce h2 {
+    font-size: clamp(28px, 8vw, 38px);
+  }
+
+  .pac-section-heading > p,
+  .pac-commerce-top > p {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .pac-news-heading {
+    margin-bottom: 12px;
+  }
+
+  .pac-news-categories {
+    gap: 13px;
+    margin-bottom: 11px;
+    padding-bottom: 7px;
+  }
+
+  .pac-news-categories button {
+    font-size: 8px;
+    padding: 5px 0;
+  }
+
+  .pac-news-grid {
+    gap: 7px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pac-news-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
+  }
+
+  .pac-news-media {
+    height: 69px;
+    min-height: 69px;
+  }
+
+  .pac-news-tag {
+    bottom: 5px;
+    font-size: 6px;
+    left: 5px;
+    padding: 4px 6px;
+  }
+
+  .pac-news-copy {
+    padding: 7px;
+  }
+
+  .pac-news-meta {
+    font-size: 6px;
+    gap: 4px;
+  }
+
+  .pac-news-meta span + span:before {
+    margin-right: 4px;
+  }
+
+  .pac-news-copy h3 {
+    font-size: 10px;
+    line-height: 1.15;
+    margin: 5px 0 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .pac-news-copy > p {
+    font-size: 7px;
+    line-height: 1.35;
+  }
+
+  .pac-news-more,
+  .pac-news-link {
+    font-size: 7px;
+    margin-top: 6px;
+  }
+
+  .pac-news-footer {
+    font-size: 7px;
+    margin-top: 9px;
+  }
+
+  .pac-schools .pac-section-heading {
+    margin-bottom: 12px;
+  }
+
+  .pac-school-grid {
+    gap: 7px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pac-school-card {
+    min-width: 0;
+  }
+
+  .pac-school-image {
+    height: 72px;
+  }
+
+  .pac-card-number {
+    font-size: 6px;
+    left: 5px;
+    padding: 4px 6px;
+    top: 5px;
+  }
+
+  .pac-school-body {
+    padding: 8px 7px;
+  }
+
+  .pac-school-body .pac-card-meta {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    font-size: 6px;
+    gap: 3px;
+    letter-spacing: 0;
+  }
+
+  .pac-school-body .pac-card-meta span {
+    display: none;
+  }
+
+  .pac-school-body h3 {
+    font-size: 9px;
+    line-height: 1.1;
+    margin: 6px 0 5px;
+    overflow-wrap: anywhere;
+  }
+
+  .pac-card-description {
+    display: -webkit-box;
+    font-size: 7px;
+    line-height: 1.35;
+    margin-bottom: 8px;
+    min-height: 0;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+  }
+
+  .pac-button-outline {
+    font-size: 7px;
+    gap: 5px;
+    padding: 6px 7px;
+  }
+
+  .pac-button-outline span {
+    font-size: 10px;
+  }
+
+  .pac-wing-grid {
+    gap: 7px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pac-wing-card {
+    min-height: 0;
+    padding: 8px;
+  }
+
+  .pac-wing-image {
+    height: 82px;
+    margin-bottom: 9px;
+  }
+
+  .pac-wing-card > .pac-card-meta {
+    font-size: 6px;
+  }
+
+  .pac-wing-card h3 {
+    font-size: 10px;
+    margin: 5px 0 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .pac-wing-card > p {
+    font-size: 7px;
+    line-height: 1.35;
+    padding-right: 4px;
+  }
+
+  .pac-round-link {
+    bottom: 7px;
+    font-size: 7px;
+    height: 22px;
+    padding: 0 7px;
+    right: 7px;
+  }
+
+  .pac-commerce-top {
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .pac-commerce-grid {
+    gap: 7px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pac-commerce-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
+  }
+
+  .pac-commerce-image {
+    height: 68px;
+    min-height: 68px;
+  }
+
+  .pac-commerce-copy {
+    padding: 8px 7px;
+  }
+
+  .pac-commerce-copy h3 {
+    font-size: 9px;
+    line-height: 1.15;
+    margin-bottom: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .pac-commerce-copy p {
+    font-size: 7px;
+    line-height: 1.35;
+    margin-bottom: 6px;
+  }
+
+  .pac-commerce-copy > span {
+    font-size: 7px;
+  }
+
+  .pac-about-heading {
+    gap: 10px;
+  }
+
+  .pac-about h2 {
+    font-size: 43px;
+  }
+
+  .pac-about-lede {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .pac-mission-grid {
+    gap: 10px;
+    margin-top: 25px;
+    padding: 17px 0;
+  }
+
+  .pac-mission-grid h3 {
+    font-size: 20px;
+  }
+
+  .pac-mission-grid > div:nth-child(2) > p,
+  .pac-read-more p {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .pac-stats {
+    margin: 4px 0 32px;
+    padding: 12px 0;
+  }
+
+  .pac-stats > div {
+    padding: 2px 6px;
+  }
+
+  .pac-stats strong {
+    font-size: 22px;
+  }
+
+  .pac-stats > div > span {
+    font-size: 6px;
+  }
+
+  .pac-current-work {
+    gap: 9px;
+    margin-bottom: 32px;
+    padding: 18px 0;
+  }
+
+  .pac-current-work h3 {
+    font-size: 20px;
+  }
+
+  .pac-current-work ul {
+    font-size: 8px;
+    gap: 6px;
+    line-height: 1.4;
+    padding-left: 13px;
+  }
+
+  .pac-current-work > div:nth-child(2) > p {
+    font-size: 8px;
+    line-height: 1.5;
+    margin-top: 9px;
+  }
+
+  .pac-journey {
+    gap: 12px;
+  }
+
+  .pac-journey-heading h3 {
+    font-size: 23px;
+  }
+
+  .pac-timeline article {
+    gap: 5px 9px;
+    grid-template-columns: 60px minmax(0, 1fr);
+    padding: 10px 0;
+  }
+
+  .pac-timeline article > span {
+    font-size: 7px;
+  }
+
+  .pac-timeline h4 {
+    font-size: 11px;
+  }
+
+  .pac-timeline p {
+    font-size: 8px;
+    line-height: 1.45;
+  }
+
+  .pac-flagship {
+    gap: 12px;
+    margin-top: 34px;
+    padding: 8px;
+  }
+
+  .pac-flagship-image {
+    height: 155px;
+  }
+
+  .pac-flagship-copy {
+    padding: 0 6px 7px;
+  }
+
+  .pac-flagship-copy h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+
+  .pac-flagship-copy > p:not(.pac-kicker) {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .pac-flagship-copy .pac-button {
+    font-size: 8px;
+    margin-top: 10px;
+    padding: 8px 11px;
+  }
+
+  .pac-people {
+    gap: 18px;
+    margin-top: 32px;
+  }
+
+  .pac-person {
+    gap: 10px;
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+
+  .pac-person-photo {
+    height: 68px;
+    width: 68px;
+  }
+
+  .pac-person h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .pac-person > div:last-child > p:last-child {
+    font-size: 8px;
+    line-height: 1.4;
+  }
+
+  .pac-footer {
+    padding: 25px 0 13px;
+  }
+
+  .pac-footer-main {
+    gap: 17px;
+    padding-bottom: 19px;
+  }
+
+  .pac-footer-main > div:first-child > p {
+    font-size: 8px;
+    margin-top: 8px;
+  }
+
+  .pac-footer-main > div:not(:first-child) {
+    gap: 7px;
+  }
+
+  .pac-footer-main > div > strong,
+  .pac-footer-main > div > a:not(.pac-brand) {
+    font-size: 8px;
+  }
+
+  .pac-footer-bottom {
+    font-size: 7px;
+    padding-top: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .pac-container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .pac-hero {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .pac-hero h1 {
+    font-size: 36px;
+  }
+
+  .pac-news-grid,
+  .pac-school-grid,
+  .pac-commerce-grid {
+    gap: 5px;
+  }
+
+  .pac-school-body,
+  .pac-commerce-copy,
+  .pac-news-copy {
+    padding: 6px 5px;
+  }
+
+  .pac-school-body h3,
+  .pac-commerce-copy h3 {
+    font-size: 8px;
+  }
+}
